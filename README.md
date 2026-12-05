@@ -57,49 +57,48 @@ Copy-paste-ready boilerplate for the classes of this module, one page per class 
 
 #### `guru.nicks.commons.auth.domain` — auth domain entities
 
-| Class | Purpose |
-|---|---|
+| Class                                                                       | Purpose                                                            |
+|-----------------------------------------------------------------------------|--------------------------------------------------------------------|
 | [BlockedTokenHash](docs/guru/nicks/commons/auth/domain/BlockedTokenHash.md) | Redis entity of a blocked access token: checksum ID + time-to-live |
 
 #### `guru.nicks.commons.redis` — Redis adapters
 
-| Class | Purpose |
-|---|---|
+| Class                                                                                     | Purpose                                                                    |
+|-------------------------------------------------------------------------------------------|----------------------------------------------------------------------------|
 | [RedisSerializerAdapterImpl](docs/guru/nicks/commons/redis/RedisSerializerAdapterImpl.md) | Binds the `NativeJavaSerializer` bean to Redis' `RedisSerializer` contract |
 
 #### `guru.nicks.commons.redis.config` — auto-configuration
 
-| Class | Purpose |
-|---|---|
-| [CommonsRedisAutoConfiguration](docs/guru/nicks/commons/redis/config/CommonsRedisAutoConfiguration.md) | JSON `RedisTemplate<String, Object>`, JWT deny-list + distributed lock services, Redisson tuning |
-| [CommonsRedisCacheAutoConfiguration](docs/guru/nicks/commons/redis/config/CommonsRedisCacheAutoConfiguration.md) | Redis-backed `persistent-*` cache managers per TTL for `@Cacheable` |
+| Class                                                                                                            | Purpose                                                                                          |
+|------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|
+| [CommonsRedisAutoConfiguration](docs/guru/nicks/commons/redis/config/CommonsRedisAutoConfiguration.md)           | JSON `RedisTemplate<String, Object>`, JWT deny-list + distributed lock services, Redisson tuning |
+| [CommonsRedisCacheAutoConfiguration](docs/guru/nicks/commons/redis/config/CommonsRedisCacheAutoConfiguration.md) | Redis-backed `persistent-*` cache managers per TTL for `@Cacheable`                              |
 
 #### `guru.nicks.commons.redis.domain` — configuration properties
 
-| Class | Purpose |
-|---|---|
+| Class                                                                      | Purpose                                                                                     |
+|----------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
 | [RedisProperties](docs/guru/nicks/commons/redis/domain/RedisProperties.md) | `spring.redis.*` connection settings: host, port, database, password, SSL scheme, pool size |
 
 #### `guru.nicks.commons.redis.impl` — service implementations
 
-| Class | Purpose |
-|---|---|
-| [BlockedJwtServiceImpl](docs/guru/nicks/commons/redis/impl/BlockedJwtServiceImpl.md) | Redis-backed JWT deny-list with per-instance Caffeine cache for fast checks |
-| [DistributedLockServiceImpl](docs/guru/nicks/commons/redis/impl/DistributedLockServiceImpl.md) | Exclusive cluster-wide locks via Redisson fair locks with TTL |
+| Class                                                                                          | Purpose                                                                     |
+|------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------|
+| [BlockedJwtServiceImpl](docs/guru/nicks/commons/redis/impl/BlockedJwtServiceImpl.md)           | Redis-backed JWT deny-list with per-instance Caffeine cache for fast checks |
+| [DistributedLockServiceImpl](docs/guru/nicks/commons/redis/impl/DistributedLockServiceImpl.md) | Exclusive cluster-wide locks via Redisson fair locks with TTL               |
 
 #### `guru.nicks.commons.redis.repository` — Spring Data repositories
 
-| Class | Purpose |
-|---|---|
+| Class                                                                                        | Purpose                                              |
+|----------------------------------------------------------------------------------------------|------------------------------------------------------|
 | [BlockedTokenRepository](docs/guru/nicks/commons/redis/repository/BlockedTokenRepository.md) | Redis key-value CRUD for the blocked-token deny-list |
 
 ## AI Tip
 
 Grab a 10% discount on **GLM Coding Plan**.
 
-🚀 Full support for 10+ top coding tools such as Claude Code, Cursor, Cline, Kilo Code, Roo Code, Sweep AI - starting at
-just $3 per month. **[Subscribe now](https://z.ai/subscribe?ic=FQFBJRY7RM)** and take advantage of the limited-time
-offer.
+🚀 Full support for 10+ top coding tools such as Claude Code, Cursor, Cline, Kilo Code, Roo Code.
+**[Subscribe now](https://z.ai/subscribe?ic=FQFBJRY7RM)** and take advantage of the limited-time offer.
 
 ![score](assets/glm47-score.png)
 
